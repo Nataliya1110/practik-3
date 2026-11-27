@@ -121,7 +121,7 @@ function App() {
           <p className="eyebrow contact-eyebrow">БУДЬМО НА ЗВ’ЯЗКУ</p>
           <h2>Попереду —<br /><em>цікаві історії.</em></h2>
           <p>Завжди рада новим знайомствам, ідеям та приводам для натхнення.</p>
-          <a className="button button-light" href="mailto:">Написати мені <span>↗</span></a>
+          <a className="button button-light" href="#about">Познайомитися ближче <span>↗</span></a>
         </div>
         <div className="contact-spark">✳</div>
       </section>
